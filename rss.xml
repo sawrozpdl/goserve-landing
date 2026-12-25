@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>GoServe — Blog</title>
+    <link>https://sawrozpdl.github.io/goserve-landing/blog</link>
+    <description>Practical guides for running a better cafe in Nepal.</description>
+    <language>en</language>
+    <item>
+      <title>Closing the Day: Shift Reconciliation for Nepali Cafes</title>
+      <link>https://sawrozpdl.github.io/goserve-landing/blog/closing-the-day-shift-reconciliation</link>
+      <guid>https://sawrozpdl.github.io/goserve-landing/blog/closing-the-day-shift-reconciliation</guid>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A step-by-step end-of-day close for cafes in Nepal — counting the drawer, matching cash and eSewa/Khalti to sales, handling discrepancies, and why it protects owners.</description>
+    </item>
+    <item>
+      <title>Cutting Food Cost: Inventory Habits That Protect Your Margin</title>
+      <link>https://sawrozpdl.github.io/goserve-landing/blog/cutting-food-cost-inventory</link>
+      <guid>https://sawrozpdl.github.io/goserve-landing/blog/cutting-food-cost-inventory</guid>
+      <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Control food cost in your Nepali cafe with better inventory habits — tracking stock, spotting waste and theft, par levels, recipe costing, and low-stock alerts.</description>
+    </item>
+    <item>
+      <title>QR Menus for Cafes in Nepal: Why and How to Set One Up</title>
+      <link>https://sawrozpdl.github.io/goserve-landing/blog/qr-menus-for-cafes</link>
+      <guid>https://sawrozpdl.github.io/goserve-landing/blog/qr-menus-for-cafes</guid>
+      <pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A practical guide to QR menus for Nepali cafes — faster ordering, instant updates, no reprinting, and how to pair a QR menu with eSewa and Khalti payments.</description>
+    </item>
+    <item>
+      <title>VAT and IRD-Compliant Billing for Nepali Restaurants</title>
+      <link>https://sawrozpdl.github.io/goserve-landing/blog/vat-ird-billing-for-restaurants</link>
+      <guid>https://sawrozpdl.github.io/goserve-landing/blog/vat-ird-billing-for-restaurants</guid>
+      <pubDate>Sat, 18 Jul 2026 00:00:00 GMT</pubDate>
+      <description>How 13% VAT and IRD billing rules work for cafes and restaurants in Nepal — when VAT applies, what a compliant bill shows, service charge, and common pitfalls.</description>
+    </item>
+    <item>
+      <title>Running a Cafe in Nepal: A Practical Daily Operations Checklist</title>
+      <link>https://sawrozpdl.github.io/goserve-landing/blog/running-a-cafe-in-nepal</link>
+      <guid>https://sawrozpdl.github.io/goserve-landing/blog/running-a-cafe-in-nepal</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A hands-on guide to running a cafe in Nepal day to day — opening and closing routines, table flow, staff roles, handling the rush, and cash versus digital.</description>
+    </item>
+  </channel>
+</rss>
